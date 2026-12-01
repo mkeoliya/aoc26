@@ -1,0 +1,5 @@
+# Puzzle inputs should not be shared (per AoC rules)
+input*
+*.in
+__pycache__/
+.venv/
